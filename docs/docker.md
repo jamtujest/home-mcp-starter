@@ -3,11 +3,7 @@
 The image is Node 24 Alpine. It runs `node index.ts` with `PORT=4040` and
 listens on `0.0.0.0`.
 
-Published names:
-
-- `ghcr.io/kody-bot/home-mcp-starter`
-- `kodybot/home-mcp-starter` on Docker Hub when that publish is configured
-
+CI publishes `ghcr.io/kody-bot/home-mcp-starter` to GitHub Container Registry.
 Tags are `latest` and `sha-<short>`.
 
 ## Compose
@@ -53,7 +49,7 @@ somewhere else inside `/data`.
 
 The same image runs in a NAS container UI:
 
-1. Pull `ghcr.io/kody-bot/home-mcp-starter:latest` (or your Hub name).
+1. Pull `ghcr.io/kody-bot/home-mcp-starter:latest`.
 2. Publish container port `4040`.
 3. Bind a persistent folder to `/data`.
 4. Set `HOME_MCP_DATA_PATH=/data`.
