@@ -1,7 +1,7 @@
 # Home MCP starter
 
 <p align="center">
-  <img src="docs/images/social-preview.jpg" alt="Home MCP starter: Kody cannot reach localhost. This server is the process that can — notes, devices, and local CLIs on your NAS." width="1280">
+  <img src="docs/images/social-preview.jpg" alt="GitHub repo kody-bot/home-mcp-starter. Home MCP starter: Kody cannot reach localhost. This server is the process that can — notes, devices, and local CLIs on your NAS." width="1280">
 </p>
 
 A small Streamable HTTP MCP server you run on a home machine or NAS and connect
