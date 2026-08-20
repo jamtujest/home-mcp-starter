@@ -1,0 +1,14 @@
+services:
+  home-mcp:
+    build: .
+    ports:
+      - '4040:4040'
+    env_file: .env
+    environment:
+      HOME_MCP_DATA_PATH: /data
+    volumes:
+      - ${HOME}/.kody/home-mcp:/data
+    restart: unless-stopped
+    # Bridge networking is enough for this starter. If you later add LAN
+    # multicast discovery (SSDP or mDNS), switch this service to
+    # `network_mode: host` so those packets reach the container.

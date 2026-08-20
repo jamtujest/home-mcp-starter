@@ -1,0 +1,16 @@
+.git
+.github
+.cursor
+.vscode
+node_modules
+**/node_modules
+coverage
+dist
+build
+data
+*.local
+*.log
+**/.DS_Store
+.env
+.env.*
+!.env.example

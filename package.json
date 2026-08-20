@@ -1,0 +1,42 @@
+{
+  "name": "home-mcp-starter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Starter for a home MCP server you can connect to Kody.",
+  "homepage": "https://github.com/kody-bot/home-mcp-starter#readme",
+  "bugs": {
+    "url": "https://github.com/kody-bot/home-mcp-starter/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kody-bot/home-mcp-starter.git"
+  },
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch server/dev-server.ts",
+    "start": "NODE_ENV=production node index.ts",
+    "test": "vitest run",
+    "lint": "oxlint .",
+    "lint:fix": "oxlint . --fix",
+    "format": "oxfmt",
+    "format:check": "oxfmt --check",
+    "validate": "npm run format:check && npm run lint && npm test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "2.0.0",
+    "dotenv": "^17.3.1",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "oxfmt": "^0.42.0",
+    "oxlint": "^1.55.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.1"
+  },
+  "engines": {
+    "node": "24.x"
+  },
+  "packageManager": "npm@11.11.1"
+}
