@@ -1,7 +1,7 @@
 # Home MCP starter
 
 <p align="center">
-  <img src="docs/images/kody-home-nas.png" alt="Kody standing next to a home NAS" width="720">
+  <img src="docs/images/social-preview.jpg" alt="Kody in a living room with his hand on a home NAS" width="1280">
 </p>
 
 A small Streamable HTTP MCP server you run on a home machine or NAS and connect
